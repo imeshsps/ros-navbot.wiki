@@ -10,3 +10,7 @@ For interfacing with hardware, I used one ESP8266 (ESP-12) and a ESP 01 because 
  or
 [ESP-12F ESP8266](https://www.ebay.com/itm/ESP-12F-ESP8266-WiFi-Wireless-Microcontroller-Module-IDE-Adapter-Plate-Arduino/401791007270?hash=item5d8c9c3a26:m:m0sB_DpoVDNVTHQyDZ-QcOg) - 3$
 
+You'll need motors with quadrature encoders. It will be easy for you. I went with ones similar to with these.
+
+[Encoder Gear Motors](https://www.aliexpress.com/item/DC-6V-210RPM-Encoder-Gear-Motor-4mm-Shaft-Encoder-Motor-With-Mounting-Bracket-65mm-Wheel-Kit/32889027863.html?spm=a2g0o.productlist.0.0.34942c4cwuIzGu&algo_pvid=6ff848b0-5128-499b-aa45-c72e4638ce5f&algo_expid=6ff848b0-5128-499b-aa45-c72e4638ce5f-2&btsid=71864dab-d297-421a-a2de-51ecdbe2df85&ws_ab_test=searchweb0_0,searchweb201602_4,searchweb201603_53) - 20$
+
