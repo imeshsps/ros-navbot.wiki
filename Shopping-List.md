@@ -6,6 +6,11 @@ Here is the list of parts i used to build this robot.. I used Nvidia Jetson Nano
 
 ![](https://i.imgur.com/vzWMzdn.png)
 
+Our robot needs to see the world, so we need a some thing like a camera ? In our case we need a more like a depth sensor. I think the cheapest depth sensor at the market we can get right now is Microsoft kinect v1. I got one for like 30$ used one from ebay and it worked well. Also now we have kinect v2 also with better resolution and more. Personally I didn't had the chance to try one my self. For this build, you can go with kinect v1.
+
+![](https://n1.sdlcdn.com/imgs/g/9/8/x5-0be97.jpg)
+
+
 For interfacing with hardware, I used one ESP8266 (ESP-12) and a ESP 01 because i was able to connect all the things i needed to ESP 12 but as wheels rotated faster, with more interrupts esp lost wifi connection to the router. So i used separate esp for reading encoders.Of course you don't need ESPs, You can simply connect everything to a arduino. At first i was just going to control robt with laptop so i went with ESP. After that i was too lazy to change it.. You can try witha arduino. Just make sure everything published and subscribed to correct topics.. I'll post the schematic for circuit i build so you can change accordingly.
 
 [NodeMCU ESP8266](https://www.ebay.com/itm/NodeMCU-ESP8266-ESP-12E-V1-0-Wifi-CP2102-IoT-Lua-267-NEW/232451934506?hash=item361f37092a:g:cIsAAOSwnn9ZlZuc)
