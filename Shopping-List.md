@@ -4,13 +4,21 @@ Here is the list of parts i used to build this robot.. I used Nvidia Jetson Nano
 
 [Nvidia Jetson Nano](https://www.arrow.com/en/products/945-13450-0000-000/nvidia ) - 99$ with free shipping
 
+![](https://cdn1.imggmi.com/uploads/2019/6/22/929dd3b4db5818df715cce511f56f1c2-full.png)
+
 For interfacing with hardware, I used one ESP8266 (ESP-12) and a ESP 01 because i was able to connect all the things i needed to ESP 12 but as wheels rotated faster, with more interrupts esp lost wifi connection to the router. So i used separate esp for reading encoders.Of course you don't need ESPs, You can simply connect everything to a arduino. At first i was just going to control robt with laptop so i went with ESP. After that i was too lazy to change it.. You can try witha arduino. Just make sure everything published and subscribed to correct topics.. I'll post the schematic for circuit i build so you can change accordingly.
 
 [NodeMCU ESP8266](https://www.ebay.com/itm/NodeMCU-ESP8266-ESP-12E-V1-0-Wifi-CP2102-IoT-Lua-267-NEW/232451934506?hash=item361f37092a:g:cIsAAOSwnn9ZlZuc)
  or
 [ESP-12F ESP8266](https://www.ebay.com/itm/ESP-12F-ESP8266-WiFi-Wireless-Microcontroller-Module-IDE-Adapter-Plate-Arduino/401791007270?hash=item5d8c9c3a26:m:m0sB_DpoVDNVTHQyDZ-QcOg) - 3$
 
+![](https://cdn.instructables.com/FCM/OBVH/IMF3U1SX/FCMOBVHIMF3U1SX.LARGE.jpg)
+
+
+
 You'll need motors with quadrature encoders. It will be easy for you. I went with ones similar to with these.
 
 [Encoder Gear Motors](https://www.aliexpress.com/item/DC-6V-210RPM-Encoder-Gear-Motor-4mm-Shaft-Encoder-Motor-With-Mounting-Bracket-65mm-Wheel-Kit/32889027863.html?spm=a2g0o.productlist.0.0.34942c4cwuIzGu&algo_pvid=6ff848b0-5128-499b-aa45-c72e4638ce5f&algo_expid=6ff848b0-5128-499b-aa45-c72e4638ce5f-2&btsid=71864dab-d297-421a-a2de-51ecdbe2df85&ws_ab_test=searchweb0_0,searchweb201602_4,searchweb201603_53) - 20$
+
+As for motor controller, I went with good old L298 -  
 
