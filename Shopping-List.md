@@ -23,9 +23,11 @@ I had it like for years laying there and it finally found it's purpose.
 And I used one ESP-01 to publish encoder readings because of the problem i mentioned earlier. They were connected to nano through WiFi with rosserial. Like i said, to do what both of these did in my project, you can simply use a one arduino uno. I'll try to upload a code for that too..
 
 
-You'll need motors with quadrature encoders. It will be easy for you. I went with ones similar to with these.
+You'll need motors with quadrature encoders. It will be easy for you. I went with ones similar to with these. Try to get it with wheels, coupler so it will make things easy.
 
 [Encoder Gear Motors](https://www.aliexpress.com/item/DC-6V-210RPM-Encoder-Gear-Motor-4mm-Shaft-Encoder-Motor-With-Mounting-Bracket-65mm-Wheel-Kit/32889027863.html?spm=a2g0o.productlist.0.0.34942c4cwuIzGu&algo_pvid=6ff848b0-5128-499b-aa45-c72e4638ce5f&algo_expid=6ff848b0-5128-499b-aa45-c72e4638ce5f-2&btsid=71864dab-d297-421a-a2de-51ecdbe2df85&ws_ab_test=searchweb0_0,searchweb201602_4,searchweb201603_53) - 20$
+
+![](https://ae01.alicdn.com/kf/HTB1_GX.c7fb_uJkSnb4q6xCrXXaq/1-2-set-6V-DC-210RPM-Encoder-Gear-Motor-4mm-Shaft-Mayitr-Powerful-Motors-With-Coupling.jpg_640x640.jpg)
 
 As for motor controller, I went with good old [L298N](https://www.ebay.com/itm/New-L298N-DC-Stepper-Motor-Driver-Module-Dual-H-Bridge-Control-Board-for-Arduino/191674305541?epid=21024969493&hash=item2ca0adcc05:g:Jb0AAOSwESNZ7v2s) - 2$
 
