@@ -1,6 +1,6 @@
 # Welcome to the ros-navbot wiki..
 
-So are you new to ROS and looking to start learning ? or You tried all the simulation stuff and want to get some hands-on experience ?
+So are you new to ROS and looking to start learning ? or You tried all the simulation stuff and want to get some hands-on experience ? or you got a Jetson Nano and want to do some ROS with it ? Well, my story started from there too..
 
 Well as i feel, there is no any other way to start learning something than getting your hands dirty with it. Well, I started learning ROS sometime ago and after following some tutorials and online courses, I wanted to try it on hardware.. So i started building this.. Let me share my experience with you..
 
