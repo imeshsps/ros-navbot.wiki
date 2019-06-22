@@ -39,4 +39,12 @@ Initially my robot chassis looked like this.
 
 ![](https://i.imgur.com/xoYsaun.jpg)
 
+![](https://i.imgur.com/qd6Unw0.jpg)
 
+So Also I used a 3S lipo battery which is 11.1v So i needed a 5v regulator and 3.3v regulators to step down voltages.
+I used a 7805 5v regulator and LD1117AV33 3v regulator.
+
+![](https://protosupplies.com/wp-content/uploads/2017/11/7805-Basic-Circuit.jpg)
+![](https://i.stack.imgur.com/XwP3l.png)
+
+So It seems like everything we need. Also get a vero board, some wires and usually soldering stuff ready. Let's start building.. I hope you enjoy this..
