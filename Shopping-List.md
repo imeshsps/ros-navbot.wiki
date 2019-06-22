@@ -4,7 +4,7 @@ Here is the list of parts i used to build this robot.. I used Nvidia Jetson Nano
 
 [Nvidia Jetson Nano](https://www.arrow.com/en/products/945-13450-0000-000/nvidia ) - 99$ with free shipping
 
-![](https://cdn1.imggmi.com/uploads/2019/6/22/929dd3b4db5818df715cce511f56f1c2-full.png)
+![](https://i.imgur.com/vzWMzdn.png)
 
 For interfacing with hardware, I used one ESP8266 (ESP-12) and a ESP 01 because i was able to connect all the things i needed to ESP 12 but as wheels rotated faster, with more interrupts esp lost wifi connection to the router. So i used separate esp for reading encoders.Of course you don't need ESPs, You can simply connect everything to a arduino. At first i was just going to control robt with laptop so i went with ESP. After that i was too lazy to change it.. You can try witha arduino. Just make sure everything published and subscribed to correct topics.. I'll post the schematic for circuit i build so you can change accordingly.
 
