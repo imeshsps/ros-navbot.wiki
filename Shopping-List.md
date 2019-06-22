@@ -33,4 +33,8 @@ As for motor controller, I went with good old [L298N](https://www.ebay.com/itm/N
 
 ![](https://i.ebayimg.com/images/g/Jb0AAOSwESNZ7v2s/s-l1600.jpg)
   
+For the chassis, one of my friends helped me with designing this chassis and I got it laser cut. I'll add the design so may be you can use it too or just go with any chassis that can fit these stuff. But it needs to be a [Differential Drive](https://groups.csail.mit.edu/drl/courses/cs54-2001s/diffdrive.html). Like the wheel configuration of turtlebot.
+
+
+
 
