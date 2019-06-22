@@ -35,6 +35,8 @@ As for motor controller, I went with good old [L298N](https://www.ebay.com/itm/N
   
 For the chassis, one of my friends helped me with designing this chassis and I got it laser cut. I'll add the design so may be you can use it too or just go with any chassis that can fit these stuff. But it needs to be a [Differential Drive](https://groups.csail.mit.edu/drl/courses/cs54-2001s/diffdrive.html). Like the wheel configuration of turtlebot.
 
+Initially my robot chassis looked like this.
 
+![](https://i.imgur.com/xoYsaun.jpg)
 
 
