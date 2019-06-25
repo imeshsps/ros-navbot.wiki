@@ -14,4 +14,4 @@ So simply, by pressing i j k l and , you can send velocity commands to move your
 
 ![](https://i.imgur.com/RezqWtm.png)
 
-So the meaning of this massage is we need a linear speed of -0.988.. ms^-1  along x axis and a -1.  
+So the meaning of this massage is we need a linear speed of -0.988.. ms^-1 along x axis and a angular velocity of -1.2239.. around z axis (yaw) of base frame of the robot. usually this frame will be like x axis faces along the front of the robot and z axis going through top.
