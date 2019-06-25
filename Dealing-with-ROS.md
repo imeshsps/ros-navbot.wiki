@@ -34,12 +34,14 @@ This node subscribes to /cmd_vel topic and calculates and publish velocity for e
 
 For this we can use `twist_to_motors.py` from the ros-navbot/differential_drive/scripts/ folder.
 
-These nodes are from the [differential_drive](http://wiki.ros.org/differential_drive) package by Jon Stephan. The package is not maintained for latest ROS versions but we can use it after some simple modifications.
+These nodes are from the [differential_drive](http://wiki.ros.org/differential_drive) package by Jon Stephan. The package is not maintained for latest ROS versions but we can use it after some simple modifications. You can find modified versions in our Git repository.
 
 ### PID Controller
 
 PID Controller is a very important part in this system. If you are not familiar with PID Concept, Please check [this](https://www.elprocus.com/the-working-of-a-pid-controller/) link. It should give you the basic idea.
 
 Here we  have two PID Controller nodes for each wheel as we launch same node twice under different names. Topics are remapped from launch file for two wheels. You can check that in launch file.
+
+I tried first with PID controller node came with [differential_drive](http://wiki.ros.org/differential_drive) package but it didn't worked well for me. So I searched for an other PID controller node and tried few and then i found gopigo_controller.py (available in ros-navbot/navbot_control/scripts/). It worked fine and I used it with this build. But still need some tuning. 
 
 
