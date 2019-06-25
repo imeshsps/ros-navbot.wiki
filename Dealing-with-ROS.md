@@ -24,4 +24,4 @@ Later when we are running ROS Navigation, move_base node will publish velocity c
 
 ### Twist to Motors Node
 
-This node subscribes 
+This node subscribes to /cmd_vel topic and calculates and publish velocity for each motor.
