@@ -25,3 +25,6 @@ Later when we are running ROS Navigation, move_base node will publish velocity c
 ### Twist to Motors Node
 
 This node subscribes to /cmd_vel topic and calculates and publish velocity for each motor. When it calculates, only the linear velocity along x-axis and angular velocity around z-axis is considered.
+
+### PID Controller
+
