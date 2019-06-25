@@ -1,0 +1,2 @@
+So here we will be talking about how to connect the hardware parts. We will be connecting Jetson Nano with ESP8266 or Arduino with the help of ROS Serial. At the moment I don't have the schematics I draw when i was working with hardware so as soon as I get my hands on those, I'll post them here.
+ 
