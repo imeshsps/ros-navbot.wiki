@@ -16,6 +16,12 @@ So simply, by pressing i j k l and , you can send velocity commands to move your
 
 So the meaning of this massage is we need a linear speed of -0.988.. ms^-1 along x axis and a angular velocity of -1.2239.. around z axis (yaw) of base frame of the robot. usually this frame will be like x axis faces along the front of the robot and z axis going through top.
 
+To install this, you can run following command.
+
+`sudo apt-get install ros-melodic-teleop-twist-keyboard`
+
+Link for the ROS package is [here](http://wiki.ros.org/teleop_twist_keyboard).. 
+
 Later when we are running ROS Navigation, move_base node will publish velocity commands to this /cmd_vel topic and navigate the robot.
 
 
@@ -26,7 +32,11 @@ Later when we are running ROS Navigation, move_base node will publish velocity c
 
 This node subscribes to /cmd_vel topic and calculates and publish velocity for each motor. When it calculates, only the linear velocity along x-axis and angular velocity around z-axis is considered.
 
+For this we can use `twist_to_motors.py` from the ros-navbot/differential_drive/scripts/ folder.
+
+These nodes are from the [differential_drive](http://wiki.ros.org/differential_drive) package by Jon Stephan. The package is not maintained for latest ROS versions but we can use it after some simple modifications.
+
 ### PID Controller
 
-PID Controller is a very important part in this system. If you are not familiar with PID Concept, Please check following link. It should give you the basic idea.
+PID Controller is a very important part in this system. If you are not familiar with PID Concept, Please check [this](https://www.elprocus.com/the-working-of-a-pid-controller/) link. It should give you the basic idea.
 
