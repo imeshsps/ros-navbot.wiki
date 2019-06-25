@@ -40,3 +40,6 @@ These nodes are from the [differential_drive](http://wiki.ros.org/differential_d
 
 PID Controller is a very important part in this system. If you are not familiar with PID Concept, Please check [this](https://www.elprocus.com/the-working-of-a-pid-controller/) link. It should give you the basic idea.
 
+Here we  have two PID Controller nodes for each wheel as we launch same node twice under different names. Topics are remapped from launch file for two wheels. You can check that in launch file.
+
+
