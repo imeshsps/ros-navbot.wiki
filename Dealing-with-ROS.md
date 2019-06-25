@@ -12,11 +12,5 @@ At first, to send velocity commands and control our robot manually we use this n
 
 So simply, by pressing i j k l and , you can send velocity commands to move your robot. The massages published to /cmd_vel topic by this node will looks like this..
 
-linear:
-  x: 0.5
-  y: 0.0
-  z: 0.0
-angular:
-  x: 0.0
-  y: 0.0
-  z: 0.0
+![](https://i.imgur.com/RezqWtm.png)
+
