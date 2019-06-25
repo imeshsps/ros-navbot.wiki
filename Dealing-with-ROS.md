@@ -15,3 +15,13 @@ So simply, by pressing i j k l and , you can send velocity commands to move your
 ![](https://i.imgur.com/RezqWtm.png)
 
 So the meaning of this massage is we need a linear speed of -0.988.. ms^-1 along x axis and a angular velocity of -1.2239.. around z axis (yaw) of base frame of the robot. usually this frame will be like x axis faces along the front of the robot and z axis going through top.
+
+Later when we are running ROS Navigation, move_base node will publish velocity commands to this node and navigate the robot.
+
+
+
+![](https://media.springernature.com/original/springer-static/image/chp%3A10.1007%2F978-1-4842-3405-1_6/MediaObjects/453257_1_En_6_Fig15_HTML.jpg)
+
+### Twist to Motors Node
+
+This node subscribes 
