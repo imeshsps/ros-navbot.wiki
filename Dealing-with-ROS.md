@@ -16,7 +16,7 @@ So simply, by pressing i j k l and , you can send velocity commands to move your
 
 So the meaning of this massage is we need a linear speed of -0.988.. ms^-1 along x axis and a angular velocity of -1.2239.. around z axis (yaw) of base frame of the robot. usually this frame will be like x axis faces along the front of the robot and z axis going through top.
 
-Later when we are running ROS Navigation, move_base node will publish velocity commands to this node and navigate the robot.
+Later when we are running ROS Navigation, move_base node will publish velocity commands to this /cmd_vel topic and navigate the robot.
 
 
 
@@ -27,4 +27,6 @@ Later when we are running ROS Navigation, move_base node will publish velocity c
 This node subscribes to /cmd_vel topic and calculates and publish velocity for each motor. When it calculates, only the linear velocity along x-axis and angular velocity around z-axis is considered.
 
 ### PID Controller
+
+PID Controller is a very important part in this system. If you are not familiar with PID Concept, Please check following link. It should give you the basic idea.
 
