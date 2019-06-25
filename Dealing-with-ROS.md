@@ -42,6 +42,8 @@ PID Controller is a very important part in this system. If you are not familiar 
 
 Here we  have two PID Controller nodes for each wheel as we launch same node twice under different names. Topics are remapped from launch file for two wheels. You can check that in launch file.
 
-I tried first with PID controller node came with [differential_drive](http://wiki.ros.org/differential_drive) package but it didn't worked well for me. So I searched for an other PID controller node and tried few and then i found gopigo_controller.py (available in ros-navbot/navbot_control/scripts/). It worked fine and I used it with this build. But still need some tuning. 
+I tried first with PID controller node came with [differential_drive](http://wiki.ros.org/differential_drive) package but it didn't worked well for me. So I searched for an other PID controller node and tried few and then i found [gopigo_controller.py](http://moorerobots.com/blog/post/4) (available in ros-navbot/navbot_control/scripts/). It worked fine and I used it with this build. But still need some tuning. 
+
+Take a look at [MooreRobots](http://moorerobots.com/blog) blog where I got this Node.
 
 
