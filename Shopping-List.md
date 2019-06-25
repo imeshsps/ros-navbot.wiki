@@ -52,4 +52,4 @@ I used a 7805 5v regulator and LD1117AV33 3v regulator.
 ![](https://protosupplies.com/wp-content/uploads/2017/11/7805-Basic-Circuit.jpg)
 ![](https://i.stack.imgur.com/XwP3l.png)
 
-So It seems like everything we need. Also get a vero board, some wires and usually soldering stuff ready. Let's start building.. I hope you enjoy this..
+So It seems like everything we need. Also get a vero board, some wires and usual soldering stuff ready. Let's start building.. I hope you enjoy this..
