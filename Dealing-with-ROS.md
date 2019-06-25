@@ -2,7 +2,7 @@ Now the next thing is getting our robot ROS ready.. So first we have to make our
 
 ![](https://i.imgur.com/rSKvRTy.jpg)
 
-Let's take a look at what each node does..
+First we have to implement this with ROS in our system to get our differential drive system running.. Don't worry it is not hard thanks to people who contributed to ROS all around the world. Let's take a look at what each node does..
 
 ### Teleop Twist Keyboard
 
