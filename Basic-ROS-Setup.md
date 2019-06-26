@@ -48,4 +48,8 @@ I tried first with PID controller node came with [differential_drive](http://wik
 
 Take a look at [MooreRobots](http://moorerobots.com/blog) blog where I got this Node. It contains some great tutorials.
 
+### rosserial
 
+With [rosserial](http://wiki.ros.org/rosserial) we can communicate with Microcontrollers. Here we use it to send the velocity commands calculated by PID controllers into esp8266 to control motors and get encoder readings. 
+
+If you're not familiar with rosserial, please take a look at [these](http://wiki.ros.org/rosserial_arduino/Tutorials) tutorials so you can get a better understanding of how to work with it. 
