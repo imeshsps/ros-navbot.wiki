@@ -55,3 +55,11 @@ With [rosserial](http://wiki.ros.org/rosserial) we can communicate with Microcon
 If you're not familiar with rosserial, please take a look at [these](http://wiki.ros.org/rosserial_arduino/Tutorials) tutorials so you can get a better understanding of how to work with it. 
 
 To install rosserial and setup your Arduino IDE to work with it, please follow the instructions [here](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup).
+
+### Differential Drive node (diff_tf)
+
+This Node calculates the odometry from Wheel encorders. Odometry massagestake following form.
+
+![](http://www.theconstructsim.com/wp-content/uploads/2017/07/odometry_msg.jpg)
+
+Odometry massage gives an estimate of a position and velocity in free space. It consist of a pose massage and a twist massage which contains those information. 
