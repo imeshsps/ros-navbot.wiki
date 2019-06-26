@@ -64,6 +64,11 @@ This Node calculates the odometry from Wheel encoders. Odometry massages take fo
 
 Odometry massage gives an estimate of position and velocity of our robot in free space. It consist of a pose massage and a twist massage which contains those information. 
 
-The [differential_drive](http://wiki.ros.org/differential_drive) package contains diff_tf node which do this job for us but when i started it I saw that even when i drive the robot forward it shows spikes of angular velocity which seems inaccurate. So I tried Differential Drive Controller from ROS Control and It was working fine. So i used that in my final  implementation. 
+The [differential_drive](http://wiki.ros.org/differential_drive) package contains diff_tf node which do this job for us but when i started it I saw that even when i drive the robot forward it shows spikes of angular velocity which seems inaccurate. So I tried [Differential Drive Controller](http://wiki.ros.org/diff_drive_controller) from [ROS Control](http://wiki.ros.org/ros_control) and It was working fine. So i used that in my final  implementation. 
 
-So I think now you have a basic idea of the system we are about to run. After starting this n
+So I think now you have a basic idea of the system we are about to run. After starting this we should be able to control our robot with teleop key board. Then you can tune PIDs for your system for better performance. 
+
+Before that, Let's take a look at ROS Control.
+
+### ROS Control
+
