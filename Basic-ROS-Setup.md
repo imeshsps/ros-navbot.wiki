@@ -58,8 +58,12 @@ To install rosserial and setup your Arduino IDE to work with it, please follow t
 
 ### Differential Drive node (diff_tf)
 
-This Node calculates the odometry from Wheel encorders. Odometry massagestake following form.
+This Node calculates the odometry from Wheel encoders. Odometry massages take following form.
 
 ![](http://www.theconstructsim.com/wp-content/uploads/2017/07/odometry_msg.jpg)
 
-Odometry massage gives an estimate of a position and velocity in free space. It consist of a pose massage and a twist massage which contains those information. 
+Odometry massage gives an estimate of position and velocity of our robot in free space. It consist of a pose massage and a twist massage which contains those information. 
+
+The [differential_drive](http://wiki.ros.org/differential_drive) package contains diff_tf node which do this job for us but when i started it I saw that even when i drive the robot forward it shows spikes of angular velocity which seems inaccurate. So I tried Differential Drive Controller from ROS Control and It was working fine. So i used that in my final  implementation. 
+
+So I think now you have a basic idea of the system we are about to run. After starting this n
