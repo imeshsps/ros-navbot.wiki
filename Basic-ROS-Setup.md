@@ -53,3 +53,5 @@ Take a look at [MooreRobots](http://moorerobots.com/blog) blog where I got this 
 With [rosserial](http://wiki.ros.org/rosserial) we can communicate with Microcontrollers. Here we use it to send the velocity commands calculated by PID controllers into esp8266 to control motors and get encoder readings. 
 
 If you're not familiar with rosserial, please take a look at [these](http://wiki.ros.org/rosserial_arduino/Tutorials) tutorials so you can get a better understanding of how to work with it. 
+
+To install rosserial and setup your Arduino IDE to work with it, please follow the instructions [here](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup).
