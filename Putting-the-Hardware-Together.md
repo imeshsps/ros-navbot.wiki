@@ -1,2 +1,3 @@
 So here we will be talking about how to connect the hardware parts. We will be connecting Jetson Nano with ESP8266 or Arduino with the help of ROS Serial and motor controller, encorders will be connected to that. At the moment I don't have the schematics I draw when i was working with hardware so as soon as I get my hands on those, I'll post them here with some explanations.
  
+![](https://i.ibb.co/0Fnqsks/Hardware-Configuration.jpg)
